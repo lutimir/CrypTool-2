@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <sample>
   <!--- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
-  <!--File name: UbchiPermut.xml-->
+  <!--File name: UbchiPermutationCryptanalysis.xml-->
   <!--Last edited: 2026.05.09-->
   <!--- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
 
@@ -39,9 +39,9 @@
 
   <!--The general section starts here:-->
   <!--- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
-  <icon file="UbchiPermut.png" />
+  <icon file="UbchiPermutationCryptanalysis.png" />
   <relevantPlugins>
     <plugin name="Ubchi" />
-    <plugin name="UbchiCribAnalysis" />
+    <plugin name="UbchiPermutationAnalysis" />
   </relevantPlugins>
 </sample>

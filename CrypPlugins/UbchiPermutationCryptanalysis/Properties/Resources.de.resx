@@ -43,13 +43,13 @@
 		<value>Übchi-Permutationsanalyse</value>
 	</data>
 	<data name="PluginTooltip" xml:space="preserve">
-		<value>Permutationskryptoanalyse der Übchi-Doppeltranspositions-Chiffre mit Pflicht-Crib, Domaenenfilterung, Arc-Consistency und CSP-Backtracking.</value>
+		<value>Permutationskryptoanalyse der Übchi-Doppeltranspositions-Chiffre mit Pflicht-Crib, Domänenfilterung, Arc-Consistency und CSP-Backtracking.</value>
 	</data>
 	<data name="InputCiphertext_Name" xml:space="preserve">
-		<value>Ciphertext</value>
+		<value>Geheimtext</value>
 	</data>
 	<data name="InputCiphertext_Description" xml:space="preserve">
-		<value>Der zu analysierende Übchi-Chiffretext</value>
+		<value>Der zu analysierende Übchi-Geheimtext</value>
 	</data>
 	<data name="InputCrib_Name" xml:space="preserve">
 		<value>Crib</value>
@@ -58,28 +58,28 @@
 		<value>Bekannter Klartextanfang (Pflichtfeld). Ohne Crib wird die Analyse nicht gestartet.</value>
 	</data>
 	<data name="OutputBestPlaintext_Name" xml:space="preserve">
-		<value>Best Plaintext</value>
+		<value>Bester Klartext</value>
 	</data>
 	<data name="OutputBestPlaintext_Description" xml:space="preserve">
-		<value>Der Klartextkandidat mit dem hoechsten Score</value>
+		<value>Der Klartextkandidat mit dem höchsten Score</value>
 	</data>
 	<data name="OutputBestKey_Name" xml:space="preserve">
-		<value>Best Key</value>
+		<value>Bester Schlüssel</value>
 	</data>
 	<data name="OutputBestKey_Description" xml:space="preserve">
-		<value>Der Permutationsschluessel des besten Kandidaten</value>
+		<value>Der Permutationsschlüssel des besten Kandidaten</value>
 	</data>
 	<data name="MinKeyLength_Caption" xml:space="preserve">
-		<value>Min. Schluessell&#228;nge</value>
+		<value>Min. Schlüssellänge</value>
 	</data>
 	<data name="MinKeyLength_Tooltip" xml:space="preserve">
-		<value>Minimale Anzahl der Spalten (Schluessell&#228;nge) fuer die Analyse</value>
+		<value>Minimale Anzahl der Spalten (Schlüssellänge) für die Analyse</value>
 	</data>
 	<data name="MaxKeyLength_Caption" xml:space="preserve">
-		<value>Max. Schluessell&#228;nge</value>
+		<value>Max. Schlüssellänge</value>
 	</data>
 	<data name="MaxKeyLength_Tooltip" xml:space="preserve">
-		<value>Maximale Anzahl der Spalten (Schluessell&#228;nge) fuer die Analyse</value>
+		<value>Maximale Anzahl der Spalten (Schlüssellänge) für die Analyse</value>
 	</data>
 	<data name="MinNulls_Caption" xml:space="preserve">
 		<value>Min. Nullzeichen</value>
@@ -103,7 +103,7 @@
 		<value>Timeout pro Schritt (Sekunden)</value>
 	</data>
 	<data name="TimeoutSeconds_Tooltip" xml:space="preserve">
-		<value>Maximale Zeit in Sekunden fuer die Analyse jeder (Schluessell&#228;nge, Nullzeichen)-Kombination</value>
+		<value>Maximale Zeit in Sekunden für die Analyse jeder (Schlüssellänge, Nullzeichen)-Kombination</value>
 	</data>
 	<data name="Header_Caption" xml:space="preserve">
 		<value>Übchi-Permutationsanalyse</value>
@@ -112,13 +112,76 @@
 		<value>Übchi-Permutationsanalyse wird gestartet...</value>
 	</data>
 	<data name="Status_Running" xml:space="preserve">
-		<value>Laeuft...</value>
+		<value>Läuft...</value>
 	</data>
 	<data name="Status_Finished" xml:space="preserve">
 		<value>Abgeschlossen</value>
 	</data>
 	<data name="Status_Stopped" xml:space="preserve">
 		<value>Gestoppt</value>
+	</data>
+	<data name="ResultList_Caption" xml:space="preserve">
+		<value>Beste Kandidaten</value>
+	</data>
+	<data name="Progress_Caption" xml:space="preserve">
+		<value>Analysefortschritt</value>
+	</data>
+	<data name="Header_Status" xml:space="preserve">
+		<value>Status</value>
+	</data>
+	<data name="Header_BestScore" xml:space="preserve">
+		<value>Bester Score</value>
+	</data>
+	<data name="Header_ElapsedTime" xml:space="preserve">
+		<value>Verstrichene Zeit</value>
+	</data>
+	<data name="Header_KeysTested" xml:space="preserve">
+		<value>Getestete Schlüssel</value>
+	</data>
+	<data name="Progress_CurrentKeyLen" xml:space="preserve">
+		<value>Aktuelle Schlüssellänge</value>
+	</data>
+	<data name="Progress_CurrentNulls" xml:space="preserve">
+		<value>Aktuelle Nullzeichen</value>
+	</data>
+	<data name="Progress_Completed" xml:space="preserve">
+		<value>Abgeschlossen</value>
+	</data>
+	<data name="Progress_Total" xml:space="preserve">
+		<value>Gesamt</value>
+	</data>
+	<data name="Log_NoCiphertext" xml:space="preserve">
+		<value>Kein Geheimtext vorhanden.</value>
+	</data>
+	<data name="Log_CiphertextTooShort" xml:space="preserve">
+		<value>Der Geheimtext ist für den eingestellten Schlüssellängenbereich zu kurz.</value>
+	</data>
+	<data name="Log_Completed" xml:space="preserve">
+		<value>Analyse abgeschlossen. Bester Score: {0:F2}</value>
+	</data>
+	<data name="Log_AnalysisError" xml:space="preserve">
+		<value>Fehler während der Analyse: {0}</value>
+	</data>
+	<data name="Col_Rank" xml:space="preserve">
+		<value>#</value>
+	</data>
+	<data name="Col_Score" xml:space="preserve">
+		<value>Score</value>
+	</data>
+	<data name="Col_Key" xml:space="preserve">
+		<value>Schlüssel</value>
+	</data>
+	<data name="Col_KeyLength" xml:space="preserve">
+		<value>Schl.-Länge</value>
+	</data>
+	<data name="Col_Nulls" xml:space="preserve">
+		<value>Nullen</value>
+	</data>
+	<data name="Col_Plaintext" xml:space="preserve">
+		<value>Klartext</value>
+	</data>
+	<data name="Col_Cribs" xml:space="preserve">
+		<value>Info</value>
 	</data>
 </root>
 

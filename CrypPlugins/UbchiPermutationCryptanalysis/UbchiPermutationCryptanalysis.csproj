@@ -79,7 +79,7 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="AllLetterAnagramming.cs" />
-<Compile Include="UbchiPermutationAnalysis.cs" />
+    <Compile Include="UbchiPermutationAnalysis.cs" />
     <Compile Include="UbchiPermutationAnalysisSettings.cs" />
     <Compile Include="UbchiPermutationAnalysisPresentation.xaml.cs">
       <DependentUpon>UbchiPermutationAnalysisPresentation.xaml</DependentUpon>
@@ -120,9 +120,6 @@
   </ItemGroup>
   <ItemGroup>
     <Resource Include="Images\ubchi_crib.png" />
-  </ItemGroup>
-  <ItemGroup>
-    <None Include="DOKUMENTACIA.md" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>
